@@ -1,0 +1,2 @@
+PROJECT_NAME           = "nd-session"
+@INCLUDE = ../libstele/mk/Doxyfile
